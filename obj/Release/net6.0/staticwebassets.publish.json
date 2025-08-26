@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "Hash": "yBVxXLeTyikwtL0i2YwIHmdHPx7YwwCwJLepAWf8728=",
+  "Source": "Segurança",
+  "BasePath": "_content/Segurança",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Segurança\\wwwroot",
+      "Source": "Segurança",
+      "ContentRoot": "C:\\Users\\joaoc\\Documents\\.Dev\\Senai\\Segurança\\wwwroot\\",
+      "BasePath": "_content/Segurança",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\joaoc\\Documents\\.Dev\\Senai\\Segurança\\wwwroot\\index.html",
+      "SourceId": "Segurança",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\joaoc\\Documents\\.Dev\\Senai\\Segurança\\wwwroot\\",
+      "BasePath": "_content/Segurança",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}

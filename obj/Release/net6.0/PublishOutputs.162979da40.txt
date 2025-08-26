@@ -1,0 +1,13 @@
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\Segurança.exe
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\appsettings.Development.json
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\appsettings.json
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\Segurança.dll
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\Segurança.deps.json
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\Segurança.runtimeconfig.json
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\Segurança.pdb
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\System.Data.SqlClient.dll
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\runtimes\win-arm64\native\sni.dll
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\runtimes\win-x64\native\sni.dll
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\runtimes\win-x86\native\sni.dll
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\joaoc\Documents\.Dev\Senai\Segurança\bin\Release\net6.0\publish\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
